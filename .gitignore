@@ -3,3 +3,5 @@
 *_analyse.json
 exams.json
 plan.json
+progress.json
+__pycache__/
