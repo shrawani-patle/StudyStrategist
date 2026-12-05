@@ -95,17 +95,20 @@ config = types.GenerateContentConfig(
            set_strength, change_hours],
 )
 
-chat = client.chats.create(model="gemini-3.5-flash", config=config)
+def new_chat():
+    return client.chats.create(model="gemini-3.5-flash", config=config)
 
-print("Study agent ready! Type 'exit' to stop.")
-while True:
-    message = input("\nYou: ").strip()
-    if message.lower() in ["exit", "quit"]:
-        break
-    try:
-        response = chat.send_message(message)
-        print("\nAgent:", response.text)
-        if not response.text:
-            print("Empty reply", response)
-    except Exception as e:
-        print("Problem:", e)
+
+if __name__ == "__main__":
+    chat = new_chat()
+    print("Study agent ready! Type 'exit' to stop.")
+    while True:
+        message = input("\nYou: ").strip()
+        if message.lower() in ["exit", "quit"]:
+            break
+        try:
+            response = chat.send_message(message)
+            print("\nAgent:", response.text)
+        except Exception as e:
+            print("Problem:", e)
+
