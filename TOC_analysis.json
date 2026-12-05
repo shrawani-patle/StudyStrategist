@@ -1,0 +1,104 @@
+[
+  {
+    "question": "1. (a) Explain different types of Formal Grammar and classify the following grammar with proper justification :\nA -> abB|cC\nB -> caB|Cc\nC -> abC| c",
+    "chapter": "Formal Grammars",
+    "topic": "Chomsky Hierarchy",
+    "marks": 2
+  },
+  {
+    "question": "1. (b) Prove that the string \"ictictaea\" is valid for the grammar using leftmost derivation and also draw parse tree :\nS -> ictS/ictSeS/a",
+    "chapter": "Context-Free Grammars",
+    "topic": "Derivations and Parse Trees",
+    "marks": 2
+  },
+  {
+    "question": "1. (c) Design DFA to accept :\n(i) Language, L = {w : Na(w) mod 3 > Nb(w) mod 3}. \u03a3 = {a, b}.\n(ii) All strings for {0, 1}, divisible by 101.\n(iii) All strings of (0, 1) with no more than three 0's.",
+    "chapter": "Finite Automata",
+    "topic": "DFA Design",
+    "marks": 6
+  },
+  {
+    "question": "2. (a) Convert following NFA wtih R\u2013transitions to NFA without R\u2013transitions.\n\u03b4 0 1 R\n->q0 q0, q1 q1 q2\nq1 \u2013 q1 q2\nq2 q2 \u2013 \u2013",
+    "chapter": "Finite Automata",
+    "topic": "NFA with Epsilon Transitions",
+    "marks": 2
+  },
+  {
+    "question": "2. (b) Design the optimized Deterministic finite automata for the following NFA :\n\u03b4 0 1\n->p p, q p\nq r r\nr s \u2013\n*s s s",
+    "chapter": "Finite Automata",
+    "topic": "NFA to DFA Conversion",
+    "marks": 6
+  },
+  {
+    "question": "2. (c) Construct Mealy m/c equivalent to following Moore m/c :\nNext State\nPS a=0 a=1 Output\nq0 q3 q1 0\nq1 q1 q2 1\nq2 q2 q3 0\nq3 q3 q0 0",
+    "chapter": "Finite Automata",
+    "topic": "Moore to Mealy Conversion",
+    "marks": 2
+  },
+  {
+    "question": "3. (a) Construct a NFA for the Regular Expression : (0*1*)*000(0+1)*.",
+    "chapter": "Regular Expressions and Languages",
+    "topic": "Regular Expression to NFA",
+    "marks": 2
+  },
+  {
+    "question": "3. (b) Optimize following grammar :\nS -> aC/SB\nA -> bCCa\nB -> aSB/bBC\nC -> aBC/ad",
+    "chapter": "Context-Free Grammars",
+    "topic": "Grammar Simplification",
+    "marks": 3
+  },
+  {
+    "question": "3. (c) Get CNF for following grammar :\nS -> a|aA|B\nA -> aBB|\u03b5\nB -> Aa|b",
+    "chapter": "Context-Free Grammars",
+    "topic": "Chomsky Normal Form",
+    "marks": 3
+  },
+  {
+    "question": "3. (d) Write regular expression for :\n(i) All strings of {a, b, c} with no more than 3 a.\n(ii) All strings of 0 and 1 with even nos. of 1s.",
+    "chapter": "Regular Expressions and Languages",
+    "topic": "Regular Expressions",
+    "marks": 2
+  },
+  {
+    "question": "4. (a) Obtain PDA for following CFG :\nS -> aAA\nA -> aS/bS/a",
+    "chapter": "Pushdown Automata",
+    "topic": "CFG to PDA Conversion",
+    "marks": 3
+  },
+  {
+    "question": "4. (b) Convert the given Push Down Automata to Context Free Grammar.\nM=({q0, q1}, {0, 1}, {Z0, X}, \u03b4, q0, Z0, \u03a6) where \u03b4 is given below :\n\u03b4 (q0, 1, Z0) -> {(q0, XZ0)}\n\u03b4 (q0, 1, X) -> {(q0, XX)}\n\u03b4 (q0, 0, X) -> {(q1, X)}\n\u03b4 (q0, \u03b5, Z0) -> {(q0, \u03b5)}\n\u03b4 (q1, 1, X) -> {(q1, \u03b5)}\n\u03b4 (q1, 0, Z0) -> {(q0, Z0)}",
+    "chapter": "Pushdown Automata",
+    "topic": "PDA to CFG Conversion",
+    "marks": 3
+  },
+  {
+    "question": "4. (c) Construct a Pushdown Automata for the language :\nL= {0n 1m 0n / m, n >= 1}",
+    "chapter": "Pushdown Automata",
+    "topic": "PDA Design",
+    "marks": 4
+  },
+  {
+    "question": "5. (a) Design Turing Machine that recognizes the presence of substring '111' and replace it with '101'.",
+    "chapter": "Turing Machines",
+    "topic": "Turing Machine Design",
+    "marks": 5
+  },
+  {
+    "question": "5. (b) Design Turing machine for :\nL= {an bm cn / n, m >= 1}",
+    "chapter": "Turing Machines",
+    "topic": "Turing Machine Design",
+    "marks": 5
+  },
+  {
+    "question": "6. (a) Prove that the function f(x, y) = xy is primitive recursive function.",
+    "chapter": "Computability Theory",
+    "topic": "Primitive Recursive Functions",
+    "marks": 5
+  },
+  {
+    "question": "6. (b) Prove that the language is not regular using Pumping Lemma :\nL= {ai / where i is a perfect square}",
+    "chapter": "Regular Expressions and Languages",
+    "topic": "Pumping Lemma for Regular Languages",
+    "marks": 5
+  }
+]
